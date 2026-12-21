@@ -99,6 +99,10 @@ The same foundation runs **[Akademi Hijaiyyah Indonesia](https://akademihijaiyya
 <a href="mailto:admin@akademihijaiyyahindonesia.com"><img src="https://img.shields.io/badge/Email-admin%40akademihijaiyyahindonesia.com-3ee08a?style=for-the-badge&logo=maildotru&logoColor=3ee08a&labelColor=062014" alt="Email: admin@akademihijaiyyahindonesia.com"></a>
 <a href="mailto:amratullohinternationalacademy@gmail.com"><img src="https://img.shields.io/badge/Email-amratullohinternationalacademy%40gmail.com-e4b23a?style=for-the-badge&logo=gmail&logoColor=e4b23a&labelColor=062014" alt="Email: amratullohinternationalacademy@gmail.com"></a>
 <br>
+<a href="https://www.instagram.com/Amratulloh"><img src="https://img.shields.io/badge/Instagram-@Amratulloh-e4b23a?style=for-the-badge&logo=instagram&logoColor=e4b23a&labelColor=062014" alt="Instagram: @Amratulloh"></a>
+<a href="https://www.facebook.com/Amratulloh"><img src="https://img.shields.io/badge/Facebook-@Amratulloh-3ee08a?style=for-the-badge&logo=facebook&logoColor=3ee08a&labelColor=062014" alt="Facebook: @Amratulloh"></a>
+<a href="https://www.threads.net/@Amratulloh"><img src="https://img.shields.io/badge/Threads-@Amratulloh-e4b23a?style=for-the-badge&logo=threads&logoColor=e4b23a&labelColor=062014" alt="Threads: @Amratulloh"></a>
+<br>
 <a href="https://www.youtube.com/@PondokHijaiyyah"><img src="https://img.shields.io/badge/YouTube-@PondokHijaiyyah-3ee08a?style=for-the-badge&logo=youtube&logoColor=3ee08a&labelColor=062014" alt="YouTube: @PondokHijaiyyah"></a>
 </p>
 
