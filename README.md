@@ -17,7 +17,7 @@
 
 I design **Hijaiyyah Mathematics**, a formal framework that maps the 28 canonical Hijaiyyah letterforms to 18-component integer vectors, and I build the computing stack that runs on it: the **LISAN** language, the **HISA** instruction set, the **HVM** virtual machine and **HCPU** Verilog hardware targeting a Gowin FPGA.
 
-I am the inventor and chief architect at the **[Hijaiyyah Mathematical Computing Laboratory (HMCL)](https://www.hijaiyyahmathematic.tech)**, under the **Amratulloh International Academy Foundation**.
+I am the founder of the **[Amratulloh International Academy Education and Social Foundation](https://akademihijaiyyahindonesia.com)**, and the inventor and chief architect at its **[Hijaiyyah Mathematical Computing Laboratory (HMCL)](https://www.hijaiyyahmathematic.tech)**.
 
 <table>
 <tr>
